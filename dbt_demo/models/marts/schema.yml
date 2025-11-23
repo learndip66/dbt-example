@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: monthly_orders
+    description: "Cantidad de órdenes por mes"
+    columns:
+      - name: order_month
+        description: "Mes de la orden"
+        tests:
+          - not_null
+      - name: count
+        description: "Cantidad de órdenes en el mes"
+        tests:
+          - not_null
+          - greater_than: {min: 0 }
